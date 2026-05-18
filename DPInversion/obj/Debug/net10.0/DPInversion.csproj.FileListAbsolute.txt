@@ -1,0 +1,14 @@
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\bin\Debug\net10.0\DPInversion.exe
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\bin\Debug\net10.0\DPInversion.deps.json
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\bin\Debug\net10.0\DPInversion.runtimeconfig.json
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\bin\Debug\net10.0\DPInversion.dll
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\bin\Debug\net10.0\DPInversion.pdb
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.AssemblyInfoInputs.cache
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.AssemblyInfo.cs
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.csproj.CoreCompileInputs.cache
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.dll
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\refint\DPInversion.dll
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.pdb
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\DPInversion.genruntimeconfig.cache
+C:\Users\shriv\Desktop\Solid Principles\DPInversion\obj\Debug\net10.0\ref\DPInversion.dll

@@ -1,0 +1,14 @@
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.AssemblyInfoInputs.cache
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.AssemblyInfo.cs
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.csproj.CoreCompileInputs.cache
+C:\Users\shriv\Desktop\Solid Principles\Liskov\bin\Debug\net10.0\Liskov.exe
+C:\Users\shriv\Desktop\Solid Principles\Liskov\bin\Debug\net10.0\Liskov.deps.json
+C:\Users\shriv\Desktop\Solid Principles\Liskov\bin\Debug\net10.0\Liskov.runtimeconfig.json
+C:\Users\shriv\Desktop\Solid Principles\Liskov\bin\Debug\net10.0\Liskov.dll
+C:\Users\shriv\Desktop\Solid Principles\Liskov\bin\Debug\net10.0\Liskov.pdb
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.dll
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\refint\Liskov.dll
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.pdb
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\Liskov.genruntimeconfig.cache
+C:\Users\shriv\Desktop\Solid Principles\Liskov\obj\Debug\net10.0\ref\Liskov.dll
